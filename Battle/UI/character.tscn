@@ -1,0 +1,38 @@
+[gd_scene load_steps=3 format=3 uid="uid://bp5ad6eulfyeo"]
+
+[ext_resource type="Texture2D" uid="uid://cl8kco2duc0qx" path="res://Battle/Player Sprites/cloud.png" id="1_1itm5"]
+[ext_resource type="Script" uid="uid://dvb6fuebtbc4i" path="res://Battle/UI/character.gd" id="1_l5w0a"]
+
+[node name="Character" type="Control"]
+custom_minimum_size = Vector2(256, 256)
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_l5w0a")
+
+[node name="HBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 0
+offset_right = 173.0
+offset_bottom = 141.0
+
+[node name="Label" type="Label" parent="HBoxContainer"]
+layout_mode = 2
+
+[node name="ActionTimer" type="ProgressBar" parent="HBoxContainer"]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+
+[node name="Health" type="ProgressBar" parent="HBoxContainer"]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+
+[node name="Photo" type="TextureRect" parent="HBoxContainer"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+texture = ExtResource("1_1itm5")
+stretch_mode = 2
+
+[connection signal="value_changed" from="HBoxContainer/ActionTimer" to="." method="_on_action_timer_value_changed"]

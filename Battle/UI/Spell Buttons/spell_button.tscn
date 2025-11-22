@@ -1,0 +1,20 @@
+[gd_scene load_steps=3 format=3 uid="uid://dudmly8qomh4v"]
+
+[ext_resource type="Texture2D" uid="uid://ccdltx3xm2du5" path="res://Battle/UI/Spell Buttons/ice.png" id="1_n5qtu"]
+[ext_resource type="Script" uid="uid://8xb5pbhoiuti" path="res://Battle/UI/Spell Buttons/spell_button.gd" id="2_enmos"]
+
+[node name="SpellButton" type="Button"]
+custom_minimum_size = Vector2(64, 64)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -943.0
+offset_bottom = -510.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Name"
+icon = ExtResource("1_n5qtu")
+alignment = 0
+script = ExtResource("2_enmos")
+
+[connection signal="pressed" from="." to="." method="_on_pressed"]
