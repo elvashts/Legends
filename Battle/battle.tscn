@@ -15,6 +15,7 @@ grow_vertical = 2
 script = ExtResource("1_ksnli")
 
 [node name="BG" type="TextureRect" parent="."]
+visible = false
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -29,6 +30,7 @@ offset_right = 1150.0
 offset_bottom = 329.0
 
 [node name="Characters" type="GridContainer" parent="."]
+visible = false
 custom_minimum_size = Vector2(128, 128)
 layout_mode = 1
 anchors_preset = 2
@@ -62,6 +64,7 @@ offset_bottom = 40.0
 texture = ExtResource("3_o5tja")
 
 [node name="MagicList" type="ScrollContainer" parent="."]
+visible = false
 layout_mode = 1
 anchors_preset = 7
 anchor_left = 0.5
@@ -78,6 +81,7 @@ grow_vertical = 0
 layout_mode = 2
 
 [node name="VictoryDefeat" type="TextureRect" parent="."]
+visible = false
 layout_mode = 0
 offset_left = 346.0
 offset_top = 230.0

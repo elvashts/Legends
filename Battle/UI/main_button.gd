@@ -1,21 +1,10 @@
 extends Button
 
-var type
-signal press(type)
+var fn
 
-# Called when the node enters the scene tree for the first time.
-func _ready() -> void:
-	pass # Replace with function body.
+func setup(s, f):
+	$'.'.text = s
+	fn = f
 
-
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(_delta: float) -> void:
-	pass
-	
-func setup(enum_type):
-	type = enum_type
-	$".".text = Global.battle_buttons_text[type]
-	
-
-func _on_pressed() -> void:
-	press.emit(type)
+func _on_pressed():
+	fn.call()
